@@ -1,0 +1,19 @@
+{
+    "name" : "visual2002/food-app-php",
+    "description" : "Food order application",
+    "authors": [
+        {
+            "name": "Viishal Avinash",
+            "email": "viishal.avinash1@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "Framework/",
+            "App\\": "App/"
+        }
+    },
+    "require": {
+        "stripe/stripe-php": "^14.4"
+    }
+}
